@@ -1,0 +1,33 @@
+S20 grid ready
+S20 grid ready
+S22 Home KESTREL F09 1 LAP SPORT
+S22 Garage KESTREL F09 1 LAP SPORT
+S22 selected MERIDIAN R7 body=4 groups=12 mass=1360
+S22 keyboard confirmed
+S22 selected KESTREL F09 body=4 groups=12 mass=815
+S20 grid ready
+S22 Home KESTREL F09 1 LAP SPORT
+S22 Setup KESTREL F09 1 LAP SPORT
+S22 gamepad confirmed
+S20 grid ready
+S22 Home KESTREL F09 2 LAPS PRO
+S20 grid ready
+S22 Drive KESTREL F09 2 LAPS PRO
+S20 lights out
+S22 Pause KESTREL F09 2 LAPS PRO
+S22 Drive KESTREL F09 2 LAPS PRO
+S22 lap 1 time=6.000042 tires=4
+S22 lap 2 time=132.3765 tires=4
+S20 sector 1 174.89
+S20 sector 2 217.97
+S20 P1 27   LAGOON 246.13 recoveries=0 maxLateral=4.62
+S20 P2 09   YOU 261.70 recoveries=0 maxLateral=2.09
+S22 Results KESTREL F09 2 LAPS PRO
+S20 P3 54   HIBISCUS 283.96 recoveries=0 maxLateral=5.51
+S22 finish True pos=2 time=261.6988 recoveries=0
+S20 grid ready
+S22 Drive KESTREL F09 2 LAPS PRO
+S22 Pause KESTREL F09 2 LAPS PRO
+S20 grid ready
+S22 Home KESTREL F09 2 LAPS PRO
+S22 test True

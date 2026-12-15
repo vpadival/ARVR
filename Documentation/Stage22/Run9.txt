@@ -1,0 +1,33 @@
+S20 grid ready
+S20 grid ready
+S22 Home KESTREL F09 1 LAP SPORT
+S22 Garage KESTREL F09 1 LAP SPORT
+S22 selected MERIDIAN R7 body=4 groups=12 mass=1360
+S22 keyboard confirmed
+S20 grid ready
+S22 Home MERIDIAN R7 1 LAP SPORT
+S22 Setup MERIDIAN R7 1 LAP SPORT
+S22 gamepad confirmed
+S20 grid ready
+S22 Home MERIDIAN R7 3 LAPS CLUB
+S20 grid ready
+S22 Drive MERIDIAN R7 3 LAPS CLUB
+S20 lights out
+S22 Pause MERIDIAN R7 3 LAPS CLUB
+S22 Drive MERIDIAN R7 3 LAPS CLUB
+S22 lap 1 time=6.000042 tires=4
+S22 lap 2 time=148.6676 tires=4
+S22 lap 3 time=293.9956 tires=4
+S20 sector 1 341.86
+S20 sector 2 390.45
+S20 P1 R7   YOU 439.47 recoveries=0 maxLateral=1.89
+S22 Results MERIDIAN R7 3 LAPS CLUB
+S20 P2 27   LAGOON 542.18 recoveries=0 maxLateral=4.45
+S20 P3 54   HIBISCUS 628.18 recoveries=0 maxLateral=4.49
+S22 finish True pos=1 time=439.4721 recoveries=0
+S20 grid ready
+S22 Drive MERIDIAN R7 3 LAPS CLUB
+S22 Pause MERIDIAN R7 3 LAPS CLUB
+S20 grid ready
+S22 Home MERIDIAN R7 3 LAPS CLUB
+S22 test True

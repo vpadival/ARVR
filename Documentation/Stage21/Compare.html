@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Southpoint • Lighting comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10171a;color:#f2f0e8;font:16px system-ui}main{width:min(94%,1250px);margin:4vh auto}header,nav,footer{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}small{color:#eabc73;letter-spacing:.21em;font-weight:700}h1{font-size:clamp(23px,4vw,43px);margin:6px 0 15px;letter-spacing:-.04em}button{background:#213033;color:#ddd;border:0;padding:12px 18px;font:inherit;cursor:pointer;border-radius:4px}button[aria-pressed=true]{background:#efbb6d;color:#151719}figure{position:relative;aspect-ratio:16/9;margin:12px 0;background:#202729;--cut:45%}img,input{position:absolute;inset:0;width:100%;height:100%;margin:0}#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}input{opacity:0;cursor:ew-resize;z-index:2}figure:focus-within{outline:2px solid #efbb6d}i{height:100%;position:absolute;left:var(--cut);border-left:2px solid white}i:before{position:absolute;content:'◀  ▶';background:#10171add;top:48%;left:-23px;padding:10px 7px;font:14px system-ui;white-space:pre;border-radius:4px}footer{font-size:14px;color:#d6dbdc}p{color:#adbabe;font-size:14px}
+</style>
+<main><small>PROJECT HORIZON &nbsp; / &nbsp; SOUTHPOINT</small><header><h1>Daylight to dusk</h1><nav><button data-shot="Grid" aria-pressed="true">Starting grid</button><button data-shot="Launch" aria-pressed="false">Cockpit</button><button data-shot="Sprint" aria-pressed="false">Chase</button></nav></header>
+<figure><img id="after" src="Grid.png" alt="Stage 21 at sunset"><img id="before" src="../Stage20/Grid.png" alt="Stage 20 in daylight"><i></i><input type="range" aria-label="Daylight image width" min="0" max="100" value="45"></figure>
+<footer><strong>20 &nbsp; / &nbsp; Daylight</strong><span>Drag the divider or use the arrow keys</span><strong>21 &nbsp; / &nbsp; Dusk</strong></footer>
+<p>Windows player captures from the same camera sequence. Vehicle positions can vary slightly between runs.</p></main>
+<script>
+const slider=document.querySelector('input'),fig=document.querySelector('figure');
+slider.oninput=()=>fig.style.setProperty('--cut',slider.value+'%');
+const buttons=document.querySelectorAll('button');
+for(const b of buttons)b.onclick=()=>{for(const t of buttons)t.setAttribute('aria-pressed',String(t===b));document.querySelector('#before').src='../Stage20/'+b.dataset.shot+'.png';document.querySelector('#after').src=b.dataset.shot+'.png'};
+</script></html>

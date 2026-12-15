@@ -1,0 +1,59 @@
+6000.7.0f1
+Chassis Center: (0.00, 0.64, 0.00), Extents: (0.99, 0.56, 2.70) triangles 63472/63472 slots 7 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Body extent (-0.99, 0.09, -2.70) (0.99, 1.20, 2.70)
+Cockpit Center: (0.00, 0.51, -0.06), Extents: (0.37, 0.29, 0.64) triangles 3952/3952 slots 4 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Steering Center: (0.00, 0.00, 0.00), Extents: (0.18, 0.09, 0.04) triangles 2524/2524 slots 6 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Dashboard Center: (0.00, 0.03, -0.04), Extents: (0.04, 0.02, 0.00) triangles 116/116 slots 2 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Wheel_FL Center: (-0.01, 0.00, 0.00), Extents: (0.15, 0.36, 0.36) triangles 9460/9460 slots 8 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Upright_FL Center: (-0.08, 0.09, 0.13), Extents: (0.05, 0.04, 0.05) triangles 216/216 slots 2 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Wheel_FR Center: (0.01, 0.00, 0.00), Extents: (0.15, 0.36, 0.36) triangles 9460/9460 slots 8 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Upright_FR Center: (0.08, 0.09, 0.13), Extents: (0.05, 0.04, 0.05) triangles 216/216 slots 2 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Wheel_RL Center: (-0.01, 0.00, 0.00), Extents: (0.19, 0.37, 0.37) triangles 9460/9460 slots 8 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Upright_RL Center: (-0.11, 0.09, 0.13), Extents: (0.05, 0.04, 0.05) triangles 216/216 slots 2 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Wheel_RR Center: (0.01, 0.00, 0.00), Extents: (0.19, 0.37, 0.37) triangles 9460/9460 slots 8 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Upright_RR Center: (0.11, 0.09, 0.13), Extents: (0.05, 0.04, 0.05) triangles 216/216 slots 2 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Driver Center: (0.00, 0.65, -0.18), Extents: (0.25, 0.36, 0.41) triangles 9418/9418 slots 7 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Raceway Center: (181.00, 37.82, 166.82), Extents: (763.04, 63.91, 252.91) triangles 10968/10968 slots 1 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Road sample (-492.61, 27.58, -74.70) normal (0.18, 0.98, -0.13)
+Circuit Center: (181.76, 37.47, 166.82), Extents: (788.53, 64.23, 258.51) triangles 13794/13794 slots 4 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+PitRoad Center: (64.40, -3.26, 4.29), Extents: (373.35, 23.16, 66.01) triangles 1372/1372 slots 1 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+PitLane Center: (70.67, -5.06, -10.45), Extents: (333.31, 22.35, 62.70) triangles 2820/2820 slots 4 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Trackside Center: (182.51, 36.55, 162.70), Extents: (788.14, 66.59, 272.39) triangles 33617/33617 slots 5 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+PitWall Center: (25.93, -7.23, -9.63), Extents: (227.03, 18.95, 36.82) triangles 2712/2712 slots 2 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Kit_Linkedpitgaragebay Center: (0.00, 3.15, -0.07), Extents: (6.00, 3.39, 11.03) triangles 8452/8452 slots 9 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Kit_Linkedpitgaragebay_Far Center: (0.00, 3.15, -0.07), Extents: (6.00, 3.39, 11.03) triangles 2366/2366 slots 9 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+GarageFront Center: (-69.32, 1.05, -63.73), Extents: (84.53, 11.57, 25.12) triangles 4084/4084 slots 7 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Ramps Center: (-71.30, 3.26, -52.73), Extents: (83.00, 4.37, 15.22) triangles 196/196 slots 1 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Kit_Tyrerack Center: (0.00, 0.45, 0.00), Extents: (0.84, 0.37, 0.42) triangles 2484/2484 slots 3 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Kit_Tyrerack_Far Center: (0.00, 0.45, 0.00), Extents: (0.83, 0.37, 0.41) triangles 694/694 slots 3 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Paddock Center: (25.05, -11.44, -98.53), Extents: (179.55, 22.74, 76.53) triangles 6681/6681 slots 11 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Kit_Paddockteamtransporter Center: (-1.10, 1.66, 0.00), Extents: (7.35, 1.66, 1.26) triangles 6284/6284 slots 7 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Kit_Paddockteamtransporter_Far Center: (-1.10, 1.66, 0.00), Extents: (7.34, 1.66, 1.25) triangles 1758/1758 slots 7 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Kit_Coveredspectatorstand Center: (0.00, 6.10, 0.44), Extents: (36.00, 6.56, 13.56) triangles 48734/48734 slots 8 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Kit_Coveredspectatorstand_Far Center: (0.00, 6.10, 0.44), Extents: (36.00, 6.56, 13.56) triangles 7118/7118 slots 8 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Spectator Center: (-38.54, 5.77, 25.11), Extents: (131.07, 13.80, 33.75) triangles 2035/2035 slots 3 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Fence Center: (-13.14, 5.44, -19.29), Extents: (172.49, 22.35, 87.99) triangles 23364/23364 slots 4 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Plant_Coconutpalm02 Center: (2.50, 9.91, 0.33), Extents: (5.65, 9.96, 5.58) triangles 2894/2894 slots 5 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Plant_Coconutpalm02_Far Center: (2.46, 9.95, 0.43), Extents: (5.35, 10.00, 5.48) triangles 796/796 slots 5 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Plant_Coconutpalm01 Center: (1.61, 8.65, -0.62), Extents: (3.97, 8.70, 5.09) triangles 2894/2894 slots 5 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Plant_Coconutpalm01_Far Center: (1.61, 8.69, -0.54), Extents: (3.79, 8.73, 5.00) triangles 802/802 slots 5 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Plant_Coconutpalm03 Center: (1.00, 7.56, -0.24), Extents: (5.59, 7.61, 4.87) triangles 2894/2894 slots 5 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Plant_Coconutpalm03_Far Center: (0.98, 7.61, -0.18), Extents: (5.35, 7.65, 4.68) triangles 808/808 slots 5 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Plant_Coconutpalm04 Center: (0.70, 6.13, 0.59), Extents: (4.49, 6.18, 4.43) triangles 2894/2894 slots 5 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Plant_Coconutpalm04_Far Center: (0.65, 6.17, 0.57), Extents: (4.42, 6.22, 4.34) triangles 807/807 slots 5 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Terrain Center: (181.06, 57.87, 165.10), Extents: (964.00, 192.89, 456.00) triangles 54948/54948 slots 1 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Terrain_Collision Center: (181.08, 57.87, 165.13), Extents: (964.07, 192.89, 456.08) triangles 24725/24725 slots 1 transform (0.00, 180.00, 0.00) (1.00, 1.00, 1.00)
+Audio/Coast and Track Atmosphere.wav 56 s
+Audio/Garage Room.wav 15.41667 s
+Audio/Mechanical Foley and Ignition.wav 15.16667 s
+Audio/Powertrain Kestrel 09.wav 27 s
+Audio/Powertrain Kestrel 27.wav 27 s
+Audio/Powertrain Kestrel 54.wav 27 s
+Audio/Wind and Tire Scrub.wav 26 s
+All imported bounds within 2 mm. Source material names verified.
+Survey rows 1372 misses 0 max height delta 3.576279E-07 m
+FL gap 0.05479985 m, contact (1.45, -0.19, 1.08) normal (0.11, 0.99, 0.03)
+FR gap 0.05479962 m, contact (1.72, -0.19, -0.57) normal (0.11, 0.99, 0.01)
+RL gap 0.05441183 m, contact (-2.02, 0.21, 0.49) normal (0.11, 0.99, 0.03)
+RR gap 0.05441195 m, contact (-1.77, 0.21, -1.11) normal (0.11, 0.99, 0.01)
+Saved 87 renderers 31 LOD groups 7 static colliders, 49 URP materials

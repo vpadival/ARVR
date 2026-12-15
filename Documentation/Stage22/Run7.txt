@@ -1,0 +1,33 @@
+S21 plants=3127 instancing=True
+S20 grid ready
+S20 grid ready
+S22 Home KESTREL F09 1 LAP SPORT
+S22 Garage KESTREL F09 1 LAP SPORT
+S22 selected MERIDIAN R7 body=4 groups=12 mass=1360
+S22 keyboard confirmed
+S20 grid ready
+S22 Home MERIDIAN R7 1 LAP SPORT
+S22 Setup MERIDIAN R7 1 LAP SPORT
+S22 gamepad confirmed
+S20 grid ready
+S22 Home MERIDIAN R7 1 LAP SPORT
+S20 grid ready
+S22 Drive MERIDIAN R7 1 LAP SPORT
+S20 lights out
+S22 Pause MERIDIAN R7 1 LAP SPORT
+S22 Drive MERIDIAN R7 1 LAP SPORT
+S22 lap 1 time=6.150045 tires=4
+S20 sector 1 51.15
+S20 sector 2 99.69
+S20 P1 27   LAGOON 143.09 recoveries=0 maxLateral=4.76
+S20 P2 R7   YOU 148.66 recoveries=0 maxLateral=1.89
+S22 Results MERIDIAN R7 1 LAP SPORT
+S20 P3 54   HIBISCUS 165.31 recoveries=0 maxLateral=5.05
+S22 finish True pos=2 time=148.6625 recoveries=0
+S20 grid ready
+S22 Drive MERIDIAN R7 1 LAP SPORT
+S22 Pause MERIDIAN R7 1 LAP SPORT
+S20 grid ready
+S22 Home MERIDIAN R7 1 LAP SPORT
+S22 test True
+S21 frames=968 peak visible=573 peak vegetation triangles submitted=331492
