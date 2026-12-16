@@ -1,0 +1,103 @@
+Run 10
+S26 keyboard confirmed
+S26 gamepad confirmed
+S26 entry lap=1 at=118.99 fuel=2.35
+S26 pit station 40 wheels=4 speed=15.52
+S26 pit station 80 wheels=4 speed=15.51
+S26 pit station 120 wheels=4 speed=10.93
+S26 box j=125 dist=0.10 speed=0.00 remaining=8.20 old=SOFT wear=0.058
+S26 serviced HARD drift=0.000 contacts=4 fuel=12.12 added=10.00 elapsed=8.20 tread=1.000
+S26 pit station 160 wheels=4 speed=15.56
+S26 pit station 200 wheels=4 speed=15.56
+S26 pit station 240 wheels=4 speed=15.57
+S26 pit station 280 wheels=4 speed=15.26
+S26 pit station 320 wheels=4 speed=19.52
+S26 rejoin j=346 contacts=4 speed=70.9
+S20 P1 27   LAGOON 286.65 recoveries=0 maxLateral=4.27
+S20 P2 09   YOU 298.19 recoveries=0 maxLateral=26.19
+S20 P3 54   HIBISCUS 331.49 recoveries=0 maxLateral=4.35
+S26 weather verified=True peak=0 drying=False grip=1
+S26 plan stops=1 start=5 used=5.893 added=10.000 final=9.106 tires=HARD peakKph=56.05 boxError=0.10 valid=True
+S26 finish True pos=2 time=298.1889 recoveries=0
+S26 test True
+Run 11
+S26 keyboard confirmed
+S26 gamepad confirmed
+S26 request=True lap=1 station=158
+S26 entry lap=1 at=148.93 fuel=2.76
+S26 pit station 40 wheels=4 speed=15.55
+S26 pit station 80 wheels=4 speed=15.57
+S26 pit station 120 wheels=4 speed=11.08
+S26 box j=125 dist=0.03 speed=0.00 remaining=8.20 old=SOFT wear=0.053
+S26 serviced WET drift=0.000 contacts=4 fuel=12.53 added=10.00 elapsed=8.20 tread=1.000
+S26 pit station 160 wheels=4 speed=15.62
+S26 pit station 200 wheels=4 speed=15.62
+S26 pit station 240 wheels=4 speed=15.63
+S26 pit station 280 wheels=4 speed=15.19
+S26 pit station 320 wheels=4 speed=19.23
+S26 rejoin j=346 contacts=4 speed=70.2
+S20 P1 27   LAGOON 319.79 recoveries=0 maxLateral=4.19
+S20 P2 R7   YOU 357.41 recoveries=0 maxLateral=26.27
+S20 P3 54   HIBISCUS 369.14 recoveries=0 maxLateral=4.25
+S26 weather verified=True peak=1 drying=False grip=0.76
+S26 plan stops=1 start=5 used=5.200 added=10.000 final=9.801 tires=WET peakKph=56.30 boxError=0.06 valid=True
+S26 finish True pos=2 time=357.4067 recoveries=0
+S26 test True
+Run 12
+S26 keyboard confirmed
+S26 gamepad confirmed
+S26 entry lap=2 at=257.24 fuel=0.11
+S26 pit station 40 wheels=4 speed=15.51
+S26 emergency drive
+S26 pit station 80 wheels=4 speed=9.98
+S26 pit station 120 wheels=4 speed=9.17
+S26 box j=125 dist=0.10 speed=0.00 remaining=11.20 old=SOFT wear=0.117
+S26 serviced HARD drift=0.000 contacts=4 fuel=16.00 added=16.00 elapsed=11.21 tread=1.000
+S26 pit station 160 wheels=4 speed=15.56
+S26 pit station 200 wheels=4 speed=15.56
+S26 pit station 240 wheels=4 speed=15.57
+S26 pit station 280 wheels=4 speed=15.26
+S26 pit station 320 wheels=4 speed=19.52
+S26 rejoin j=346 contacts=4 speed=70.9
+S20 P1 27   LAGOON 436.90 recoveries=0 maxLateral=4.27
+S20 P2 09   YOU 444.89 recoveries=0 maxLateral=26.17
+S20 P3 54   HIBISCUS 503.79 recoveries=0 maxLateral=4.36
+S26 weather verified=True peak=1 drying=True grip=1
+S26 plan stops=1 start=5 used=7.607 added=16.000 final=13.393 tires=HARD peakKph=56.05 boxError=0.11 valid=True
+S26 finish True pos=2 time=444.8942 recoveries=0
+S26 test True
+Run 13
+S26 keyboard confirmed
+S26 gamepad confirmed
+S26 entry lap=1 at=134.14 fuel=2.80
+S26 pit station 40 wheels=4 speed=15.55
+S20 P1 27   LAGOON 144.50 recoveries=0 maxLateral=4.26
+S26 pit station 80 wheels=4 speed=15.57
+S26 pit station 120 wheels=4 speed=11.06
+S26 box j=125 dist=0.06 speed=0.00 remaining=8.20 old=SOFT wear=0.051
+S26 serviced HARD drift=0.001 contacts=4 fuel=12.57 added=10.00 elapsed=8.20 tread=1.000
+S20 P2 54   HIBISCUS 166.90 recoveries=0 maxLateral=4.35
+S26 pit station 160 wheels=4 speed=15.62
+S20 P3 R7   YOU 171.73 recoveries=0 maxLateral=26.21
+S26 weather verified=True peak=0 drying=False grip=1
+S26 plan stops=1 start=5 used=2.520 added=10.000 final=12.480 tires=HARD peakKph=56.31 boxError=0.07 valid=True
+S26 finish True pos=3 time=171.7281 recoveries=0
+S26 test True
+Run 14
+S26 keyboard confirmed
+S26 gamepad confirmed
+S20 P1 09   YOU 133.61 recoveries=0 maxLateral=2.10
+S26 weather verified=True peak=0 drying=False grip=1
+S26 plan stops=0 start=10 used=2.478 added=0.000 final=7.523 tires=MEDIUM peakKph=0.00 boxError=0.00 valid=True
+S26 finish True pos=1 time=133.6077 recoveries=0
+S26 test True
+Run 15
+S26 keyboard confirmed
+S26 gamepad confirmed
+S20 P1 27   LAGOON 250.07 recoveries=0 maxLateral=4.34
+S20 P2 09   YOU 264.08 recoveries=0 maxLateral=2.10
+S20 P3 54   HIBISCUS 287.58 recoveries=0 maxLateral=4.39
+S26 weather verified=True peak=0 drying=False grip=1
+S26 plan stops=0 start=16 used=4.932 added=0.000 final=11.069 tires=MEDIUM peakKph=0.00 boxError=0.00 valid=True
+S26 finish True pos=2 time=264.0803 recoveries=0
+S26 test True
