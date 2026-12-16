@@ -1,0 +1,141 @@
+Run 14
+S24 road slots=1 tires=12
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 DUSK RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 DUSK RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 DUSK RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 Drive KESTREL F09 1 LAP PRO
+S24 Drive KESTREL F09 1 LAP PRO
+S24 visible=False gap=--
+S20 P1 27   LAGOON 139.21 recoveries=0 maxLateral=4.23
+S20 P2 09   YOU 147.50 recoveries=0 maxLateral=1.92
+S20 P3 54   HIBISCUS 160.79 recoveries=0 maxLateral=4.43
+S24 weather verified=True peak=1 drying=False grip=0.76
+S24 finish True pos=2 time=147.4977 recoveries=0
+S24 DUSK RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 Drive KESTREL F09 1 LAP PRO
+S24 DUSK RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 test True
+Run 15
+S24 road slots=1 tires=12
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 MORNING RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 MORNING RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 MORNING RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 loaded vehicle=1 time=165.499 samples=3312
+S24 reference 165.4985
+S24 MORNING RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 loaded vehicle=1 time=165.499 samples=3312
+S24 Drive MERIDIAN R7 1 LAP SPORT
+S24 Drive MERIDIAN R7 1 LAP SPORT
+S24 visible=True gap=+0.42
+S20 P1 R7   YOU 175.67 recoveries=0 maxLateral=1.75
+S24 weather verified=True peak=1 drying=False grip=0.76
+S24 finish True pos=1 time=175.6697 recoveries=0
+S24 MORNING RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 loaded vehicle=1 time=165.499 samples=3312
+S24 Drive MERIDIAN R7 1 LAP SPORT
+S24 MORNING RAIN at 0.0s RAIN wet=1.00 grip=0.76
+S24 test True
+Run 16
+S24 road slots=1 tires=12
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 Drive MERIDIAN R7 2 LAPS SPORT
+S24 Drive MERIDIAN R7 2 LAPS SPORT
+S24 visible=False gap=--
+S24 NOON CHANGING at 16.9s RAIN wet=0.01 grip=1.00
+S24 NOON CHANGING at 75.5s DAMP wet=1.00 grip=0.76
+S24 NOON CHANGING at 126.1s DRY wet=0.08 grip=0.98
+S20 P1 27   LAGOON 292.77 recoveries=0 maxLateral=4.28
+S20 P2 R7   YOU 302.03 recoveries=0 maxLateral=1.90
+S20 P3 54   HIBISCUS 337.40 recoveries=0 maxLateral=4.33
+S24 weather verified=True peak=1 drying=True grip=1
+S24 finish True pos=2 time=302.032 recoveries=0
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 Drive MERIDIAN R7 2 LAPS SPORT
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 test True
+Run 17
+S24 road slots=1 tires=12
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 MORNING CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 Drive MERIDIAN R7 1 LAP SPORT
+S24 Drive MERIDIAN R7 1 LAP SPORT
+S24 visible=False gap=--
+S24 NOON CHANGING at 16.9s RAIN wet=0.01 grip=1.00
+S24 NOON CHANGING at 75.5s DAMP wet=1.00 grip=0.76
+S24 NOON CHANGING at 126.1s DRY wet=0.08 grip=0.98
+S20 P1 27   LAGOON 151.54 recoveries=0 maxLateral=4.27
+S20 P2 R7   YOU 156.69 recoveries=0 maxLateral=1.90
+S20 P3 54   HIBISCUS 173.92 recoveries=0 maxLateral=4.33
+S24 weather verified=True peak=1 drying=True grip=1
+S24 finish True pos=2 time=156.6929 recoveries=0
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 Drive MERIDIAN R7 1 LAP SPORT
+S24 NOON CHANGING at 0.0s DRY wet=0.00 grip=1.00
+S24 test True
+Run 18
+S24 road slots=1 tires=12
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 MORNING CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 MORNING CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 MORNING CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 MORNING CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 Drive KESTREL F09 1 LAP PRO
+S24 Drive KESTREL F09 1 LAP PRO
+S24 visible=False gap=--
+S20 P1 27   LAGOON 124.99 recoveries=0 maxLateral=4.34
+S20 P2 09   YOU 132.37 recoveries=0 maxLateral=2.07
+S20 P3 54   HIBISCUS 144.11 recoveries=0 maxLateral=4.47
+S24 weather verified=True peak=0 drying=False grip=1
+S24 finish True pos=2 time=132.3688 recoveries=0
+S24 MORNING CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 Drive KESTREL F09 1 LAP PRO
+S24 MORNING CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 test True
+Run 19
+S24 road slots=1 tires=12
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 Drive MERIDIAN R7 1 LAP SPORT
+S24 Drive MERIDIAN R7 1 LAP SPORT
+S24 visible=False gap=--
+S20 P1 27   LAGOON 143.54 recoveries=0 maxLateral=4.30
+S20 P2 R7   YOU 148.66 recoveries=0 maxLateral=1.89
+S20 P3 54   HIBISCUS 165.88 recoveries=0 maxLateral=4.32
+S24 weather verified=True peak=0 drying=False grip=1
+S24 finish True pos=2 time=148.6625 recoveries=0
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 Drive MERIDIAN R7 1 LAP SPORT
+S24 DUSK CLEAR at 0.0s DRY wet=0.00 grip=1.00
+S24 test True

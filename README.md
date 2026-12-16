@@ -1,23 +1,25 @@
 # Project Horizon VR
 
-![Southpoint time trial](Documentation/Stage23/Ghost.png)
+![Southpoint in the rain](Documentation/Stage24/Rain.png)
 
 Race the Kestrel F09 or Meridian R7 against two rivals at Southpoint Circuit. Choose one to three laps, a difficulty and a starting camera.
 
-Select **Time Trial** for a solo standing start. Complete a clean run to save a reference for the selected car. On later attempts, follow the cyan ghost and compare three sector times. A negative gap means you are ahead. Turn Ghost off to keep only the timing comparison. Using recovery invalidates that attempt.
+Open **Race Setup** to choose morning, noon or dusk and clear, rainy or changing weather. In changing weather a shower crosses the circuit, then the track gradually dries. Tire grip and opponent pace respond to the road surface.
 
-## Open Stage 23
+Select **Time Trial** for a solo standing start. Complete a clean run to save a reference for the selected car, weather and time of day. On later attempts, follow the cyan ghost and compare three sector times. A negative gap means you are ahead. Turn Ghost off to keep only the timing comparison. Using recovery invalidates that attempt.
+
+## Open Stage 24
 
 1. Install Git LFS and run `git lfs install` before cloning. In an existing clone, run `git lfs pull`.
 2. In Unity Hub, add **UnityProject** inside the checkout. The repository root also contains the earlier Stage 17 project.
 3. Open with Unity 6000.7.0f1 and let Unity restore packages and import assets.
-4. Open [Southpoint Trial](UnityProject/Assets/Horizon23/Southpoint%20Trial.unity) and press Play.
+4. Open [Southpoint Weather](UnityProject/Assets/Horizon24/Southpoint%20Weather.unity) and press Play.
 
 Use the arrow keys and Enter to navigate. Drive with WASD, change camera with C and pause with Esc. Desktop play works without a headset. PC VR requires a compatible OpenXR runtime and still needs hardware testing.
 
-For a Windows build, install Windows Build Support and use **Tools > Horizon > Build Stage 23 PC XR**. The output goes to `Builds/Stage23` outside the UnityProject folder.
+For a Windows build, install Windows Build Support and use **Tools > Horizon > Build Stage 24 PC XR**. The output goes to `Builds/Stage24` outside the UnityProject folder.
 
-[Stage 23 guide and tests](Documentation/Stage23/Validation.md) · [Driving controls](Documentation/Stage22/Controls.md) · [Stage 22 scene](UnityProject/Assets/Horizon22/Southpoint%20Weekend.unity)
+[Stage 24 weather and tests](Documentation/Stage24/Validation.md) · [Stage 23 guide and tests](Documentation/Stage23/Validation.md) Â· [Driving controls](Documentation/Stage22/Controls.md) Â· [Stage 22 scene](UnityProject/Assets/Horizon22/Southpoint%20Weekend.unity)
 
 ## Source files
 
