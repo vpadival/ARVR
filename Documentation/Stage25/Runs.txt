@@ -1,0 +1,76 @@
+Run 10
+S25 road slots=1 tires=12
+S25 keyboard confirmed
+S25 gamepad confirmed
+S25 Drive MERIDIAN R7 1 LAP PRO
+S25 Drive MERIDIAN R7 1 LAP PRO
+S25 visible=False gap=--
+S20 P1 27   LAGOON 140.30 recoveries=0 maxLateral=4.23
+S20 P2 54   HIBISCUS 161.83 recoveries=0 maxLateral=4.43
+S20 P3 R7   YOU 166.99 recoveries=0 maxLateral=2.06
+S25 weather verified=True peak=1 drying=False grip=0.76
+S25 drive manual=True ABS=True/170 TC=True/961 up=3 down=2 refused=0 peakRPM=7604 temp=37.55897,38.87757,44.72359,45.69595 wear=0.03089928,0.03275736,0.04408888,0.0460761 audioFrames=493920 verified=True
+S25 finish True pos=3 time=166.9902 recoveries=0
+S25 Drive MERIDIAN R7 1 LAP PRO
+S25 test True
+Run 11
+S25 road slots=1 tires=12
+S25 keyboard confirmed
+S25 gamepad confirmed
+S25 Drive KESTREL F09 2 LAPS SPORT
+S25 Drive KESTREL F09 2 LAPS SPORT
+S25 visible=False gap=--
+S20 P1 09   YOU 272.29 recoveries=0 maxLateral=2.07
+S20 P2 27   LAGOON 297.80 recoveries=0 maxLateral=4.27
+S20 P3 54   HIBISCUS 339.17 recoveries=0 maxLateral=4.36
+S25 weather verified=True peak=1 drying=True grip=1
+S25 drive manual=False ABS=False/0 TC=False/0 up=5 down=4 refused=0 peakRPM=13556 temp=67.90353,71.67283,86.26633,88.7598 wear=0.06910603,0.07352857,0.09872022,0.1027911 audioFrames=793800 verified=True
+S25 finish True pos=1 time=272.2866 recoveries=0
+S25 Drive KESTREL F09 2 LAPS SPORT
+S25 test True
+Run 12
+S25 road slots=1 tires=12
+S25 keyboard confirmed
+S25 gamepad confirmed
+S25 loaded vehicle=1 time=166.987 samples=3341
+S25 reference 166.9871
+S25 loaded vehicle=1 time=166.987 samples=3341
+S25 Drive MERIDIAN R7 1 LAP SPORT
+S25 Drive MERIDIAN R7 1 LAP SPORT
+S25 visible=True gap=+0.40
+S20 P1 R7   YOU 177.10 recoveries=0 maxLateral=1.84
+S25 weather verified=True peak=1 drying=False grip=0.76
+S25 drive manual=False ABS=True/153 TC=True/914 up=4 down=3 refused=0 peakRPM=7667 temp=36.3399,37.49248,42.92402,43.72125 wear=0.0305166,0.03217684,0.0433685,0.04511575 audioFrames=529200 verified=True
+S25 finish True pos=1 time=177.0957 recoveries=0
+S25 loaded vehicle=1 time=166.987 samples=3341
+S25 Drive MERIDIAN R7 1 LAP SPORT
+S25 test True
+Run 13
+S25 road slots=1 tires=12
+S25 keyboard confirmed
+S25 gamepad confirmed
+S25 reference 0
+S25 Drive KESTREL F09 1 LAP SPORT
+S25 brake limit=78.5 top=91.1 final=0.34 up=1 down=1 blocked=1 abs=660 tc=551 samples=264600 passed=True
+Run 14
+S25 road slots=1 tires=12
+S25 keyboard confirmed
+S25 gamepad confirmed
+S25 reference 0
+S25 Drive MERIDIAN R7 1 LAP SPORT
+S25 brake limit=72.5 top=91.1 final=0.36 up=1 down=1 blocked=1 abs=750 tc=155 samples=317520 passed=True
+Run 15
+S25 road slots=1 tires=12
+S25 keyboard confirmed
+S25 gamepad confirmed
+S25 Drive KESTREL F09 1 LAP PRO
+S25 Drive KESTREL F09 1 LAP PRO
+S25 visible=False gap=--
+S20 P1 27   LAGOON 126.37 recoveries=0 maxLateral=4.34
+S20 P2 09   YOU 133.59 recoveries=0 maxLateral=2.07
+S20 P3 54   HIBISCUS 145.05 recoveries=0 maxLateral=4.39
+S25 weather verified=True peak=0 drying=False grip=1
+S25 drive manual=True ABS=False/0 TC=True/708 up=2 down=1 refused=0 peakRPM=13447 temp=70.52155,73.39909,85.26026,87.35988 wear=0.03456703,0.03681556,0.04795998,0.05012692 audioFrames=405720 verified=True
+S25 finish True pos=2 time=133.5859 recoveries=0
+S25 Drive KESTREL F09 1 LAP PRO
+S25 test True
