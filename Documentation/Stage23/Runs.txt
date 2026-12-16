@@ -1,0 +1,86 @@
+Run 2
+S23 reference 0
+S23 visible=False gap=--
+S23 saved vehicle=0 time=132.369 samples=2649
+S20 P1 09   YOU 132.37 recoveries=0 maxLateral=2.07
+S23 sectors=45.51244,88.60647,132.3688 saved=True old=0
+S23 finish True pos=1 time=132.3688 recoveries=0
+S23 loaded vehicle=0 time=132.369 samples=2649
+S23 test True
+Run 3
+S23 reference 0
+S23 visible=False gap=--
+S23 saved vehicle=1 time=148.663 samples=2975
+S20 P1 R7   YOU 148.66 recoveries=0 maxLateral=1.89
+S23 sectors=51.13995,99.68595,148.6625 saved=True old=0
+S23 finish True pos=1 time=148.6625 recoveries=0
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 test True
+Run 4
+S23 visible=False gap=--
+S20 P1 27   LAGOON 124.36 recoveries=0 maxLateral=4.62
+S20 P2 54   HIBISCUS 143.28 recoveries=0 maxLateral=5.51
+S20 P3 R7   YOU 148.66 recoveries=0 maxLateral=1.89
+S23 finish True pos=3 time=148.6625 recoveries=0
+S23 test True
+Run 5
+S23 loaded vehicle=0 time=132.369 samples=2649
+S23 reference 132.3688
+S23 loaded vehicle=0 time=132.369 samples=2649
+S23 visible=True gap=+0.42
+S20 P1 09   YOU 140.41 recoveries=0 maxLateral=2.16
+S23 sectors=48.15777,93.97772,140.4104 saved=False old=132.3688
+S23 finish True pos=1 time=140.4104 recoveries=0
+S23 loaded vehicle=0 time=132.369 samples=2649
+S23 test True
+Run 6
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 reference 148.6625
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 visible=True gap=+0.39
+S20 P1 R7   YOU 157.71 recoveries=0 maxLateral=1.68
+S23 sectors=54.12024,105.7502,157.7098 saved=False old=148.6625
+S23 finish True pos=1 time=157.7098 recoveries=0
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 test True
+Run 7
+S23 loaded vehicle=0 time=132.369 samples=2649
+S23 reference 132.3688
+S23 loaded vehicle=0 time=132.369 samples=2649
+S23 visible=False gap=0.00
+S20 P1 09   YOU 136.39 recoveries=1 maxLateral=2.08
+S23 sectors=49.53484,92.62945,136.3889 saved=False old=132.3688
+S23 finish True pos=1 time=136.3889 recoveries=1
+S23 loaded vehicle=0 time=132.369 samples=2649
+S23 test True
+Run 9
+S23 loaded vehicle=0 time=132.369 samples=2649
+S23 reference 132.3688
+S23 loaded vehicle=0 time=132.369 samples=2649
+S23 visible=False gap=-0.05
+S23 saved vehicle=0 time=129.329 samples=2588
+S20 P1 09   YOU 129.33 recoveries=0 maxLateral=2.05
+S23 sectors=44.51379,86.58515,129.3289 saved=True old=132.3688
+S23 finish True pos=1 time=129.3289 recoveries=0
+S23 loaded vehicle=0 time=129.329 samples=2588
+S23 test True
+Run 10
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 reference 148.6625
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 visible=False gap=+0.39
+S20 P1 R7   YOU 157.71 recoveries=0 maxLateral=1.68
+S23 sectors=54.12024,105.7502,157.7098 saved=False old=148.6625
+S23 finish True pos=1 time=157.7098 recoveries=0
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 test True
+Run 11
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 reference 148.6625
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 visible=False gap=0.00
+S20 P1 R7   YOU 152.92 recoveries=1 maxLateral=1.89
+S23 sectors=55.40319,103.951,152.9199 saved=False old=148.6625
+S23 finish True pos=1 time=152.9199 recoveries=1
+S23 loaded vehicle=1 time=148.663 samples=2975
+S23 test True
